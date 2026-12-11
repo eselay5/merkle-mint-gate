@@ -29,6 +29,10 @@ Deployment outline:
 3. Deploy with `root`, `mintPrice`, `maxSupply`, and `admin`.
 4. Call `mint(proof, max)` with exact payment.
 
+## Events
+- `LeafMinted` records leaf, minter, quantity, and new leaf total.
+- `RootUpdated` records the old and new root.
+
 ## Caveats
 - The contract stores only the current root; old roots stop working immediately.
 - Changing `max` changes the leaf and therefore the proof.
